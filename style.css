@@ -1,0 +1,26 @@
+.tab{
+    color: indianred;
+}
+script{
+    color: blue;
+}
+.navbar{
+    display: flex;
+}
+nav{
+    background-color:rgb(218, 221, 221);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 22px;
+    font-size: small;
+}
+li{
+    margin-left: 20px;
+}
